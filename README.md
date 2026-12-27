@@ -51,8 +51,8 @@ Contoh isi `env.example.json`:
 
 ```json
 {
-  "SUPABASE_URL": "https://mdlypxxnuqecxcuvugrc.supabase.co",
-  "SUPABASE_PUBLISHABLE_KEY": "sb_publishable_9wLLkX_9jBYrASlV-A2r0Q_RYMus2bW"
+  "SUPABASE_URL": "Token di ambil dari api supabase",
+  "SUPABASE_PUBLISHABLE_KEY": "Token di ambil dari api supabase"
 }
 ```
 
