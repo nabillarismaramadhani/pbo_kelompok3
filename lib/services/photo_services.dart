@@ -81,3 +81,4 @@ class PhotoService {
     return path;
   }
 }
+final photoService = PhotoService();
