@@ -1,6 +1,7 @@
 import 'dart:io';
 import 'package:flutter/material.dart';
 import 'package:image_picker/image_picker.dart';
+import 'package:flutter/foundation.dart' show kIsWeb;
 import '../models/photo.dart';
 import '../services/services.dart';
 
@@ -92,7 +93,9 @@ class _FormPhotoPageState extends State<FormPhotoPage> {
 
   Widget _pratinjau() {
     if (_gambarBaru != null) {
-      return Image.file(File(_gambarBaru!.path), fit: BoxFit.cover);
+      return kIsWeb
+          ? Image.network(_gambarBaru!.path, fit: BoxFit.cover)
+          : Image.file(File(_gambarBaru!.path), fit: BoxFit.cover);
     }
     if (_modeEdit) {
       return Image.network(widget.photo!.imageUrl, fit: BoxFit.cover);
