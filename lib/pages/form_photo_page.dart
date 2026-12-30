@@ -2,7 +2,7 @@ import 'dart:io';
 import 'package:flutter/material.dart';
 import 'package:image_picker/image_picker.dart';
 import '../models/photo.dart';
-import '../services/photo_services.dart';
+import '../services/services.dart';
 
 class FormPhotoPage extends StatefulWidget {
   final Photo? photo; // null = mode tambah, terisi = mode edit
