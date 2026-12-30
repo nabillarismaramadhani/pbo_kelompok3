@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import '../models/photo.dart';
-import 'form_photo_pages.dart';
+import 'form_photo_page.dart';
 class DetailPhotoPage extends StatelessWidget {
   final Photo photo;
   const DetailPhotoPage({super.key, required this.photo});

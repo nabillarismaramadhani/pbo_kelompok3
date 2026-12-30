@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
 import '../app_info.dart';
 import '../models/photo.dart';
-import '../services/photo_services.dart';
-import 'detail_photo_pages.dart';
-import 'form_photo_pages.dart';
+import '../services/services.dart';
+import 'detail_photo_page.dart';
+import 'form_photo_page.dart';
 
 class HomePage extends StatefulWidget {
   const HomePage({super.key});
